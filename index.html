@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Desafio 7 Dias para Ganhar Dinheiro Online</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f1f5f9;
+text-align:center;
+}
+
+header{
+background:#020617;
+color:white;
+padding:60px 20px;
+}
+
+h1{
+font-size:36px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:30px;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:10px;
+margin-top:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.price{
+font-size:40px;
+color:#16a34a;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:18px 40px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-size:22px;
+}
+
+.btn:hover{
+background:#15803d;
+}
+
+.timer{
+font-size:28px;
+color:red;
+margin-top:10px;
+}
+
+footer{
+margin-top:40px;
+background:#020617;
+color:white;
+padding:20px;
+}
+
+</style>
+
+<script>
+
+function countdown(){
+
+let end = new Date().getTime() + (15 * 60 * 1000);
+
+setInterval(function(){
+
+let now = new Date().getTime();
+
+let distance = end - now;
+
+let minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+
+let seconds = Math.floor((distance % (1000*60)) / 1000);
+
+document.getElementById("timer").innerHTML =
+minutes + "m " + seconds + "s ";
+
+},1000);
+
+}
+
+</script>
+
+</head>
+
+<body onload="countdown()">
+
+<header>
+
+<h1>DESAFIO 7 DIAS PARA GANHAR DINHEIRO ONLINE</h1>
+
+<p>Aprenda a criar uma renda na internet mesmo começando do zero</p>
+
+</header>
+
+<div class="container">
+
+<div class="box">
+
+<h2>O que você vai aprender</h2>
+
+<p>✔ Como começar do zero</p>
+<p>✔ Como vender na internet</p>
+<p>✔ Ferramentas gratuitas</p>
+<p>✔ Estratégia simples para iniciantes</p>
+
+</div>
+
+<div class="box">
+
+<h2>Oferta especial</h2>
+
+<p class="price">R$19,90</p>
+
+<p>Essa oferta termina em:</p>
+
+<div class="timer" id="timer"></div>
+
+<a class="btn" href="#">
+QUERO COMEÇAR AGORA
+</a>
+
+</div>
+
+<div class="box">
+
+<h2>Garantia de 7 dias</h2>
+
+<p>Se você não gostar do conteúdo pode pedir reembolso.</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 - Desafio 7 Dias</p>
+
+</footer>
+
+</body>
+</html>
